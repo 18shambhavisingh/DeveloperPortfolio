@@ -1,5 +1,5 @@
 # DeveloperPortfolio
-# 🌟 Beginner Developer Ecosystem Portfolio
+# 🌟Developer Ecosystem Portfolio
 
 **Created by: Shambhavi Singh**
 
