@@ -1,0 +1,49 @@
+total 48
+drwxr-x--- 7 shambhavi_18 shambhavi_18 4096 Dec  1 19:57 .
+drwxr-xr-x 3 root         root         4096 Dec  1 10:39 ..
+-rw------- 1 shambhavi_18 shambhavi_18 3041 Dec  1 20:14 .bash_history
+-rw-r--r-- 1 shambhavi_18 shambhavi_18  220 Dec  1 10:39 .bash_logout
+-rw-r--r-- 1 shambhavi_18 shambhavi_18 3771 Dec  1 10:39 .bashrc
+drwxr-x--- 4 shambhavi_18 shambhavi_18 4096 Dec  1 10:41 .cache
+drwxr-x--- 3 shambhavi_18 shambhavi_18 4096 Dec  1 10:41 .config
+-rw-r--r-- 1 shambhavi_18 shambhavi_18  155 Dec  1 19:57 .gitconfig
+drwxr-xr-x 2 shambhavi_18 shambhavi_18 4096 Dec  1 10:41 .landscape
+-rw-rw-r-- 1 shambhavi_18 shambhavi_18    0 Dec  1 10:41 .motd_shown
+-rw-r--r-- 1 shambhavi_18 shambhavi_18  807 Dec  1 10:39 .profile
+drwxr-xr-x 8 shambhavi_18 shambhavi_18 4096 Dec  1 19:51 DeveloperPortfolio
+drwxr-xr-x 3 shambhavi_18 shambhavi_18 4096 Dec  1 10:59 Linux_Practical
+shambhavi_18@DESKTOP-JG1MNQ0:~/DeveloperPortfolio$ ps aux | head -10
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  24604 15508 ?        Ss   19:04   0:01 /sbin/init
+root           2  0.0  0.0   3820  2520 hvc0     Sl+  19:04   0:00 /init
+root           3  0.0  0.0   3680  2220 hvc0     S+   19:04   0:00 init-watcher
+root           7  0.0  0.0   3820  2292 hvc0     Sl+  19:04   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          50  0.0  0.2  50676 19136 ?        S<s  19:04   0:00 /usr/lib/systemd/systemd-journald
+systemd+      82  0.0  0.1  22416 14396 ?        Ss   19:04   0:00 /usr/lib/systemd/systemd-resolved
+root          89  0.0  0.1  34872 12140 ?        Ss   19:04   0:05 /usr/lib/systemd/systemd-udevd
+root         111  0.0  0.0   2888  1944 ?        Ss   19:04   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         119  0.0  0.0   4472  3140 ?        Ss   19:04   0:00 /usr/sbin/cron -f -P
+shambhavi_18@DESKTOP-JG1MNQ0:~/DeveloperPortfolio$ df -h
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.9G     0  3.9G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            3.9G  4.0K  3.9G   1% /mnt/wsl
+drivers         447G  113G  334G  26% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.6G  955G   1% /
+none            3.9G   40K  3.9G   1% /mnt/wslg
+none            3.9G     0  3.9G   0% /usr/lib/wsl/lib
+rootfs          3.9G  3.4M  3.8G   1% /init
+none            3.9G  568K  3.9G   1% /run
+none            3.9G     0  3.9G   0% /run/lock
+none            3.9G     0  3.9G   0% /run/shm
+none            3.9G   80K  3.9G   1% /mnt/wslg/versions.txt
+none            3.9G   80K  3.9G   1% /mnt/wslg/doc
+C:\             447G  113G  334G  26% /mnt/c
+tmpfs           3.9G     0  3.9G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           780M   12K  780M   1% /run/user/1000
+shambhavi_18@DESKTOP-JG1MNQ0:~/DeveloperPortfolio$ free -h
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       533Mi       7.0Gi       4.2Mi       267Mi       7.1Gi
