@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shambhavi Singh | Developer Ecosystem Portfolio</title>
+  <meta name="description" content="Developer Ecosystem Portfolio, CSE103 CS Fundamentals Capstone by Shambhavi Singh, BCA (AI & Data Science), K.R. Mangalam University." />
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.12);
+      --border: rgba(148, 163, 184, 0.2);
+      --inner: rgba(15, 23, 42, 0.65);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+
+    .container { max-width: 980px; margin: 0 auto; }
+    a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+    /* Header */
+    header {
+      background: linear-gradient(135deg, #1e293b, #0f172a);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2.25rem 2rem;
+      margin-bottom: 1.5rem;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      margin-bottom: 0.9rem;
+    }
+    h1 { font-size: clamp(2rem, 5vw, 2.8rem); line-height: 1.15; margin-bottom: 0.4rem; }
+    .subtitle { color: var(--muted); font-size: 1.1rem; margin-bottom: 1rem; }
+    .meta { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; font-size: 0.95rem; color: var(--muted); margin-bottom: 1.5rem; }
+    .links { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      padding: 0.6rem 1rem;
+      border-radius: 10px;
+      font-size: 0.92rem;
+      font-weight: 500;
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.04);
+      transition: border-color 0.2s ease, color 0.2s ease;
+    }
+    .btn:hover { border-color: var(--accent); color: var(--accent); }
+    .btn-primary { background: var(--accent); color: #082f49; border-color: var(--accent); font-weight: 600; }
+    .btn-primary:hover { color: #082f49; opacity: 0.92; }
+
+    /* Sections */
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.75rem;
+      margin-bottom: 1.5rem;
+    }
+    h2 { font-size: 1.3rem; margin-bottom: 1rem; color: var(--accent); }
+    h3 { font-size: 1.05rem; margin: 1.4rem 0 0.5rem; color: var(--text); }
+    p { color: var(--muted); }
+    p + p, ul + p, p + ul, .scroll + p { margin-top: 0.8rem; }
+    ul.plain { margin: 0.6rem 0 0 1.2rem; color: var(--muted); }
+    ul.plain li { margin-bottom: 0.4rem; }
+    ul.plain strong, p strong { color: var(--text); }
+    a { color: var(--accent); }
+    code { font-size: 0.85em; background: rgba(148, 163, 184, 0.14); padding: 0.05rem 0.35rem; border-radius: 4px; color: var(--text); }
+
+    .callout {
+      margin-top: 1rem;
+      padding: 0.9rem 1.1rem;
+      background: var(--accent-soft);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      border-radius: 10px;
+      color: var(--text);
+    }
+
+    /* Tables */
+    .scroll { overflow-x: auto; margin-top: 0.75rem; border: 1px solid var(--border); border-radius: 10px; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.92rem; min-width: 34rem; }
+    th, td { text-align: left; padding: 0.65rem 0.85rem; border-bottom: 1px solid var(--border); vertical-align: top; color: var(--muted); }
+    th { background: var(--inner); color: var(--text); font-weight: 600; }
+    tr:last-child td { border-bottom: 0; }
+    td:first-child { color: var(--text); }
+
+    /* Code blocks */
+    pre {
+      background: #0b1222;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem 1.1rem;
+      overflow-x: auto;
+      font-size: 0.86rem;
+      line-height: 1.65;
+      color: #dbe4ff;
+      margin-top: 0.75rem;
+    }
+    pre .c { color: #8b9ac4; }
+
+    /* Cards and tags */
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 1rem; margin-top: 0.75rem; }
+    .card { background: var(--inner); border: 1px solid var(--border); border-radius: 12px; padding: 1.2rem; display: flex; flex-direction: column; }
+    .card h3 { margin: 0 0 0.4rem; }
+    .card p { font-size: 0.92rem; margin-bottom: 0.7rem; flex: 1; }
+    .tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.75rem; }
+    .tags span { font-size: 0.78rem; color: var(--accent); background: var(--accent-soft); border-radius: 999px; padding: 0.1rem 0.6rem; }
+    .card a.link { text-decoration: none; font-size: 0.9rem; font-weight: 500; }
+    .card a.link:hover { text-decoration: underline; }
+
+    .featured { border-left: 4px solid var(--accent); }
+    .stats { display: flex; flex-wrap: wrap; gap: 0.5rem 1.4rem; font-size: 0.9rem; color: var(--text); margin: 0.3rem 0 1.1rem; }
+    .stats strong { color: var(--accent); }
+    .featured .btn { align-self: flex-start; }
+
+    .skill-groups { display: grid; gap: 1.1rem; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
+    .skill-groups h3 { font-size: 0.98rem; margin: 0 0 0.5rem; }
+    .skills { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .skill-tag { background: var(--inner); border: 1px solid var(--border); padding: 0.35rem 0.75rem; border-radius: 8px; font-size: 0.88rem; color: var(--text); }
+
+    .contact-list { list-style: none; display: grid; gap: 0.6rem; }
+    .contact-list strong { display: inline-block; min-width: 5.5rem; }
+
+    footer { text-align: center; color: var(--muted); font-size: 0.88rem; padding-top: 0.5rem; }
+
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <!-- HEADER -->
+    <header>
+      <span class="badge">🎓 CSE103 CS Fundamentals Capstone &bull; Track B: Data Science &amp; AI/ML</span>
+      <h1>Shambhavi Singh</h1>
+      <p class="subtitle">🏫 K.R. Mangalam University, Gurugram &bull; Batch 2026&ndash;2029</p>
+      <div class="meta">
+        <span>👩‍💻 Student: Shambhavi Singh</span>
+        <span>🆔 Roll No: 2601060033</span>
+        <span>📚 BCA (Artificial Intelligence &amp; Data Science), Section C</span>
+        <span>📧 2601060033@krmu.edu.in</span>
+      </div>
+      <div class="links">
+        <a class="btn btn-primary" href="docs/DeveloperPortfolio_Capstone_Report.pdf" target="_blank" rel="noopener">📄 Full Capstone Report (PDF)</a>
+        <a class="btn" href="Portfolio/Shambhavi_Singh_Resume.pdf" target="_blank" rel="noopener">📝 Resume (PDF)</a>
+        <a class="btn" href="https://github.com/18shambhavisingh/DeveloperPortfolio" target="_blank" rel="noopener">📁 Repository</a>
+        <a class="btn" href="https://github.com/18shambhavisingh" target="_blank" rel="noopener">🐙 GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME" target="_blank" rel="noopener">💼 LinkedIn</a>
+      </div>
+    </header>
+
+    <!-- ABOUT / OVERVIEW -->
+    <section id="about">
+      <h2>🌟 About Me &amp; Overview</h2>
+      <p>This is my end-of-semester developer portfolio. It collects the practical work from all four course outcomes (CO1&ndash;CO4) in one public, reproducible place:</p>
+      <ul class="plain">
+        <li>🐧 Linux system documentation</li>
+        <li>🛠️ Four working Bash automation scripts with real run logs</li>
+        <li>🐍 A Python client that consumes the GitHub REST API</li>
+        <li>💼 Professional material that turns that work into a career asset &mdash; resume, learning roadmap, GitHub profile and LinkedIn profile</li>
+      </ul>
+      <div class="callout">✅ Every result was produced on a real machine (<strong>Ubuntu 26.04.1 LTS on WSL2, Bash 5.3.9, Python 3.12</strong>). Nothing is a mock-up: the command transcript is genuine terminal output, the API JSON is a live GitHub response, and the script logs come from actual executions.</div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <h2>🧰 Skills Demonstrated</h2>
+      <div class="skill-groups">
+        <div>
+          <h3>🐧 Operating systems</h3>
+          <div class="skills"><span class="skill-tag">Linux navigation</span><span class="skill-tag">Process &amp; resource inspection</span><span class="skill-tag">File permissions</span><span class="skill-tag">WSL2</span></div>
+        </div>
+        <div>
+          <h3>⚙️ Automation</h3>
+          <div class="skills"><span class="skill-tag">Bash variables</span><span class="skill-tag">Functions</span><span class="skill-tag">Loops</span><span class="skill-tag">Conditionals</span><span class="skill-tag">Argument parsing</span><span class="skill-tag">Exit codes</span><span class="skill-tag">Cron-friendly design</span></div>
+        </div>
+        <div>
+          <h3>🐍 Programming</h3>
+          <div class="skills"><span class="skill-tag">Python 3</span><span class="skill-tag">argparse</span><span class="skill-tag">urllib</span><span class="skill-tag">JSON</span><span class="skill-tag">Exception handling</span></div>
+        </div>
+        <div>
+          <h3>🌿 Version control</h3>
+          <div class="skills"><span class="skill-tag">Git commits with clear messages</span><span class="skill-tag">GitHub repository structure</span><span class="skill-tag">Markdown documentation</span></div>
+        </div>
+        <div>
+          <h3>🌐 Web / API</h3>
+          <div class="skills"><span class="skill-tag">REST requests</span><span class="skill-tag">Headers</span><span class="skill-tag">JSON parsing</span><span class="skill-tag">Rate-limit handling</span></div>
+        </div>
+        <div>
+          <h3>💼 Professional</h3>
+          <div class="skills"><span class="skill-tag">Resume writing</span><span class="skill-tag">ATS-friendly formatting</span><span class="skill-tag">Learning roadmap</span><span class="skill-tag">Profile optimisation</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <h2>🚀 Projects</h2>
+
+      <div class="card featured">
+        <h3>📁 DeveloperPortfolio</h3>
+        <p>My CSE103 CS Fundamentals capstone: one reproducible repository that brings together Linux documentation, Bash automation, a GitHub API client in Python, and my resume and learning roadmap. A runner script (<code>run_all.sh</code>) regenerates the evidence on demand.</p>
+        <div class="stats">
+          <span><strong>4</strong> course outcomes</span>
+          <span><strong>4</strong> Bash scripts with real logs</span>
+          <span><strong>20+</strong> Linux commands</span>
+          <span><strong>18</strong>-page report</span>
+        </div>
+        <a class="btn btn-primary" href="https://github.com/18shambhavisingh/DeveloperPortfolio" target="_blank" rel="noopener">View on GitHub</a>
+      </div>
+    </section>
+
+    <!-- STRUCTURE -->
+    <section id="structure">
+      <h2>📁 Repository Structure</h2>
+<pre>DeveloperPortfolio/
+├── README.md                     <span class="c">← you are here</span>
+├── Linux/                        <span class="c">Q1 — CO1 | system profile + command outputs</span>
+│   ├── README.md
+│   ├── system_profile.md
+│   └── commands_output.txt
+├── ShellScripts/                 <span class="c">Q2 — CO2 | Bash automation scripts</span>
+│   ├── README.md
+│   ├── 01_system_info.sh
+│   ├── 02_file_organizer.sh
+│   ├── 03_backup.sh
+│   ├── 04_disk_monitor.sh
+│   ├── run_all.sh
+│   └── outputs/
+├── API/                          <span class="c">Q3 — CO3 | API response JSON + Python script</span>
+│   ├── README.md
+│   ├── fetch_github.py
+│   ├── github_response.json
+│   ├── repos_response.json
+│   └── api_summary.txt
+├── Portfolio/                    <span class="c">Q4 — CO4 | resume, roadmap, profile evidence</span>
+│   ├── README.md
+│   ├── Shambhavi_Singh_Resume.pdf
+│   ├── resume_source.md
+│   ├── generate_resume.py
+│   └── learning_roadmap.md
+└── Screenshots/                  <span class="c">supporting screenshots for all sections</span>
+    ├── README.md
+    ├── linux_system_info_*.png
+    ├── linux_commands_*.png
+    ├── github_profile.png
+    ├── linkedin_profile.png
+    └── original/                 <span class="c">original Lab 1–3 captures (full size)</span></pre>
+      <p>The <code>docs/</code> folder holds the generated capstone report and its build script:</p>
+<pre>docs/
+├── generate_report.py
+└── DeveloperPortfolio_Capstone_Report.pdf</pre>
+    </section>
+
+    <!-- COURSE OUTCOMES -->
+    <section id="outcomes">
+      <h2>🎯 Course Outcome Coverage</h2>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Question</th><th>CO</th><th>Folder</th><th>What it demonstrates</th><th>Evidence</th></tr></thead>
+          <tbody>
+            <tr><td>🐧 Q1</td><td>CO1</td><td><code>Linux/</code></td><td>Linux system investigation and shell command fluency</td><td><code>system_profile.md</code>, <code>commands_output.txt</code>, 5 screenshots</td></tr>
+            <tr><td>🛠️ Q2</td><td>CO2</td><td><code>ShellScripts/</code></td><td>Variables, loops, conditionals, functions, automation</td><td>4 executable scripts + real logs in <code>outputs/</code></td></tr>
+            <tr><td>🌐 Q3</td><td>CO3</td><td><code>API/</code></td><td>HTTP requests, JSON parsing, error handling in Python</td><td><code>fetch_github.py</code>, live <code>github_response.json</code></td></tr>
+            <tr><td>💼 Q4</td><td>CO4</td><td><code>Portfolio/</code></td><td>Professional presentation and career planning</td><td>Resume PDF, roadmap, profile screenshots</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Q1 -->
+    <section id="q1">
+      <h2>🐧 Q1 &mdash; Linux Commands and System Documentation</h2>
+      <p><code>Linux/</code> documents the environment in two layers:</p>
+      <ul class="plain">
+        <li>🖥️ <strong>System profile</strong> &mdash; Ubuntu 26.04.1 LTS, kernel <code>6.18.58.1-microsoft-standard-WSL2</code>, Intel Core 7 240H (16 logical CPUs), 7.6 GiB RAM, 2.0 GiB swap, 1007 GB root filesystem, standard user <code>shambhavi_18</code>. It also includes two binary conversions (<code>75 → 1001011</code>, <code>110101 → 53</code>) and an explanation of why computers use binary.</li>
+        <li>📜 <strong>Command transcript</strong> &mdash; 20+ commands covering navigation (<code>pwd</code>), identity (<code>whoami</code>, <code>hostname</code>), system inspection (<code>uname</code>, <code>lscpu</code>, <code>free</code>, <code>df</code>, <code>uptime</code>, <code>ps</code>), file operations (<code>mkdir</code>, <code>touch</code>, <code>cp</code>, <code>mv</code>, <code>find</code>), search (<code>grep</code>) and permissions (<code>chmod 640</code>), each with its real output.</li>
+      </ul>
+      <p>➡️ Start with <a href="https://github.com/18shambhavisingh/DeveloperPortfolio/blob/main/Linux/README.md" target="_blank" rel="noopener">Linux/README.md</a>. The original Lab 1 Windows captures and the first Linux practical are in <code>Screenshots/original/</code>.</p>
+    </section>
+
+    <!-- Q2 -->
+    <section id="q2">
+      <h2>🛠️ Q2 &mdash; Bash Automation Scripts</h2>
+      <p><code>ShellScripts/</code> contains four independent tools and a runner:</p>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Script</th><th>What it does</th><th>Notable concepts</th></tr></thead>
+          <tbody>
+            <tr><td>📊 <code>01_system_info.sh</code></td><td>Formatted system report</td><td>command substitution, <code>printf</code>, <code>awk</code></td></tr>
+            <tr><td>🗂️ <code>02_file_organizer.sh</code></td><td>Sorts files into folders by type, with <code>--dry-run</code></td><td><code>case</code>, <code>while read</code>, associative arrays</td></tr>
+            <tr><td>💾 <code>03_backup.sh</code></td><td>Timestamped <code>tar.gz</code> backup with retention policy</td><td><code>date</code>, <code>tar</code>, array slicing</td></tr>
+            <tr><td>📈 <code>04_disk_monitor.sh</code></td><td>Disk threshold check with log and exit codes</td><td><code>df</code> parsing, comparisons, <code>exit</code></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>▶️ Every script was executed and its console output committed, for example <code>03_backup_output.txt</code> shows the retention policy deleting the oldest archive on the fourth run.</p>
+      <p>➡️ Read <a href="https://github.com/18shambhavisingh/DeveloperPortfolio/blob/main/ShellScripts/README.md" target="_blank" rel="noopener">ShellScripts/README.md</a> or reproduce everything with <code>./run_all.sh</code>. The original Lab 2 terminal captures are in <code>Screenshots/original/</code>.</p>
+    </section>
+
+    <!-- Q3 -->
+    <section id="q3">
+      <h2>🌐 Q3 &mdash; API Interaction with Python</h2>
+      <p><code>API/fetch_github.py</code> calls two GitHub REST endpoints for my own account:</p>
+<pre>GET https://api.github.com/users/18shambhavisingh
+GET https://api.github.com/users/18shambhavisingh/repos?per_page=100&amp;sort=updated</pre>
+      <p>🔧 It builds the request with the required headers, decodes the JSON, handles <code>403</code> rate limits, <code>404</code>s, timeouts and malformed payloads, then writes the raw responses and a parsed summary. The committed <code>github_response.json</code> is the real response from <strong>3 December 2026</strong>.</p>
+      <p>➡️ Read <a href="https://github.com/18shambhavisingh/DeveloperPortfolio/blob/main/API/README.md" target="_blank" rel="noopener">API/README.md</a>. The original API workspace capture is in <code>Screenshots/original/</code>.</p>
+    </section>
+
+    <!-- Q4 -->
+    <section id="q4">
+      <h2>💼 Q4 &mdash; Professional Portfolio</h2>
+      <p><code>Portfolio/</code> holds the career-facing material:</p>
+      <ul class="plain">
+        <li>📝 <strong>Resume</strong> &mdash; a one-page A4 PDF built with ReportLab, with an editable Markdown copy and the generator script. It covers education, technical skills, four projects and certifications.</li>
+        <li>🗺️ <strong>Learning roadmap</strong> &mdash; six semesters from foundations to industry readiness, with <strong>Track B (Data Science &amp; AI/ML)</strong> as the specialisation, monthly targets, a Student Marks Predictor project and a milestone table.</li>
+        <li>🔗 <strong>Profiles</strong> &mdash; GitHub and LinkedIn URLs, with screenshot evidence in <code>Screenshots/</code>.</li>
+      </ul>
+      <p>➡️ Read <a href="https://github.com/18shambhavisingh/DeveloperPortfolio/blob/main/Portfolio/README.md" target="_blank" rel="noopener">Portfolio/README.md</a>.</p>
+    </section>
+
+    <!-- QUICK START -->
+    <section id="quickstart">
+      <h2>⚡ Quick Start</h2>
+      <p>📥 Clone the repository:</p>
+<pre>git clone https://github.com/18shambhavisingh/DeveloperPortfolio.git
+cd DeveloperPortfolio</pre>
+      <p>🏃 Run each part:</p>
+<pre><span class="c"># Q2 — regenerate the script evidence (uses /tmp only)</span>
+cd ShellScripts &amp;&amp; ./run_all.sh
+
+<span class="c"># Q3 — fetch fresh GitHub API data</span>
+cd ../API &amp;&amp; python fetch_github.py
+
+<span class="c"># Q4 — rebuild the resume PDF</span>
+cd ../Portfolio &amp;&amp; python generate_resume.py
+
+<span class="c"># Full capstone report — rebuild the PDF</span>
+cd ../docs &amp;&amp; python generate_report.py</pre>
+      <p>📋 <strong>Requirements:</strong> Bash 4+, Python 3.8+, and <code>reportlab</code> only if you want to regenerate the resume PDF. The API script uses the Python standard library, so it needs no packages.</p>
+    </section>
+
+    <!-- EVIDENCE INDEX -->
+    <section id="evidence">
+      <h2>🔍 Evidence Index</h2>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>🧾 Evidence</th><th>📍 Location</th></tr></thead>
+          <tbody>
+            <tr><td>Linux system profile</td><td><code>Linux/system_profile.md</code></td></tr>
+            <tr><td>Linux terminal transcript</td><td><code>Linux/commands_output.txt</code></td></tr>
+            <tr><td>Script source code</td><td><code>ShellScripts/</code></td></tr>
+            <tr><td>Script execution logs</td><td><code>ShellScripts/outputs/</code></td></tr>
+            <tr><td>API script</td><td><code>API/fetch_github.py</code></td></tr>
+            <tr><td>Raw API JSON</td><td><code>API/github_response.json</code>, <code>API/repos_response.json</code></td></tr>
+            <tr><td>Resume PDF</td><td><a href="Portfolio/Shambhavi_Singh_Resume.pdf" target="_blank" rel="noopener"><code>Portfolio/Shambhavi_Singh_Resume.pdf</code></a></td></tr>
+            <tr><td>Learning roadmap</td><td><a href="https://github.com/18shambhavisingh/DeveloperPortfolio/blob/main/Portfolio/learning_roadmap.md" target="_blank" rel="noopener"><code>Portfolio/learning_roadmap.md</code></a></td></tr>
+            <tr><td>Full capstone report</td><td><a href="docs/DeveloperPortfolio_Capstone_Report.pdf" target="_blank" rel="noopener"><code>docs/DeveloperPortfolio_Capstone_Report.pdf</code></a></td></tr>
+            <tr><td>Screenshots</td><td><a href="https://github.com/18shambhavisingh/DeveloperPortfolio/tree/main/Screenshots" target="_blank" rel="noopener"><code>Screenshots/</code></a></td></tr>
+            <tr><td>Original lab captures</td><td><code>Screenshots/original/</code></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- LEARNING OUTCOMES -->
+    <section id="learning">
+      <h2>💡 Learning Outcomes</h2>
+      <p>Building this portfolio showed me how the individual lab skills connect. Linux is where the scripts run, Bash turns repeated work into one command, Python lets me talk to services over HTTP, and Git records every step so the work can be reviewed. Writing the resume and roadmap forced me to describe that work in the language employers use.</p>
+      <p>The main challenge was making the evidence reproducible: instead of pasting output into a document, I wrote a runner (<code>ShellScripts/run_all.sh</code>) that regenerates it, and an API script that can be re-run at any time. 🔁 That habit &mdash; <strong>automate the evidence</strong> &mdash; is the most useful thing I am taking from this course.</p>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2>🤝 Connect</h2>
+      <ul class="contact-list">
+        <li>🐙 <strong>GitHub</strong> <a href="https://github.com/18shambhavisingh" target="_blank" rel="noopener">@18shambhavisingh</a></li>
+        <li>💼 <strong>LinkedIn</strong> <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME" target="_blank" rel="noopener">Shambhavi Singh</a></li>
+        <li>📧 <strong>Email</strong> <a href="mailto:2601060033@krmu.edu.in">2601060033@krmu.edu.in</a></li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>Shambhavi Singh &bull; Developer Ecosystem Portfolio &bull; K.R. Mangalam University, Gurugram</p>
+    </footer>
+
+  </div>
+</body>
+</html>
