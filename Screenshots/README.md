@@ -35,6 +35,25 @@ The scripts and their exact console output are committed as text:
 | [`github_profile.png`](github_profile.png) | Public GitHub profile: photo, bio, company, location and repository list |
 | `linkedin_profile.png` | LinkedIn profile screenshot — **to be added before submission** |
 
+## Original lab screenshots
+
+[`original/`](original/) holds the screenshots captured for the original Lab 1 and Lab 2
+submissions, kept at full size so they can be compared with the regenerated evidence. They
+are also reproduced in [Appendix 7 of the capstone report](../docs/DeveloperPortfolio_Capstone_Report.pdf).
+
+| Image | Original submission | What it shows |
+| --- | --- | --- |
+| [`original/q1_windows_system_about.png`](original/q1_windows_system_about.png) | Lab 1 — Q1 | System > About: device name, CPU, RAM and storage |
+| [`original/q1_windows_task_manager_cpu.png`](original/q1_windows_task_manager_cpu.png) | Lab 1 — Q1 | Task Manager CPU utilisation and core count |
+| [`original/q1_windows_task_manager_memory.png`](original/q1_windows_task_manager_memory.png) | Lab 1 — Q1 | Task Manager memory composition |
+| [`original/q1_windows_task_manager_disk.png`](original/q1_windows_task_manager_disk.png) | Lab 1 — Q1 | Task Manager disk activity and capacity |
+| [`original/q1_windows_processes.png`](original/q1_windows_processes.png) | Lab 1 — Q1 | Running processes with CPU, memory, disk and network use |
+| [`original/q1_linux_basic_commands.png`](original/q1_linux_basic_commands.png) | Lab 2 — Q1 | `echo`, `cat`, `cp`, `mv`, `mkdir` and `ls` in the Linux practical |
+| [`original/q1_wsl_installation.png`](original/q1_wsl_installation.png) | Lab 2 — Q1 | Installing WSL and the Virtual Machine Platform |
+| [`original/q2_lab2_directory_structure.png`](original/q2_lab2_directory_structure.png) | Lab 2 — Q2 | `cse103_lab/LAB2` workspace created with `mkdir -p`, listed with `ls -R` |
+| [`original/q2_lab2_file_navigation.png`](original/q2_lab2_file_navigation.png) | Lab 2 — Q2 | `ls -la`, `cd` and `pwd` across the Lab 2 folders |
+| [`original/q3_api_directory_check.png`](original/q3_api_directory_check.png) | Lab 3 — Q3 | First inspection of the API folder, before the response file existed |
+
 ### Adding the LinkedIn screenshot
 
 1. Open <https://www.linkedin.com/in/shambhavi-singh-744801430> while signed in.

@@ -4,9 +4,9 @@
 
 [![Last commit](https://img.shields.io/github/last-commit/18shambhavisingh/DeveloperPortfolio)](https://github.com/18shambhavisingh/DeveloperPortfolio/commits/main)
 [![Repo size](https://img.shields.io/github/repo-size/18shambhavisingh/DeveloperPortfolio)](https://github.com/18shambhavisingh/DeveloperPortfolio)
-[![Made with](https://img.shields.io/badge/made%20with-Bash%20%7C%20Python%20%7C%20Markdown-881337)](https://github.com/18shambhavisingh/DeveloperPortfolio)
+[![Made with](https://img.shields.io/badge/made%20with-Bash%20%7C%20Python%20%7C%20Markdown-111111)](https://github.com/18shambhavisingh/DeveloperPortfolio)
 
-📄 **[Download the full capstone report (PDF)](docs/DeveloperPortfolio_Capstone_Report.pdf)** — 15 pages covering all four sections with the real evidence and screenshots.
+📄 **[Download the full capstone report (PDF)](docs/DeveloperPortfolio_Capstone_Report.pdf)** — 18 pages covering all four sections with the real evidence, screenshots and an appendix of the original lab captures.
 
 **Student:** Shambhavi Singh · **Roll No:** 2601060033
 **Course:** BCA (Artificial Intelligence & Data Science), Section C
@@ -61,7 +61,8 @@ DeveloperPortfolio/
     ├── linux_system_info_*.png
     ├── linux_commands_*.png
     ├── github_profile.png
-    └── linkedin_profile.png      ← added before submission
+    ├── linkedin_profile.png      ← added before submission
+    └── original/                 original Lab 1–3 captures (full size)
 ```
 
 The `docs/` folder holds the generated capstone report and its build script:
@@ -94,7 +95,8 @@ docs/
   operations (`mkdir`, `touch`, `cp`, `mv`, `find`), search (`grep`) and permissions
   (`chmod 640`), each with its real output.
 
-➡️ Start with [`Linux/README.md`](Linux/README.md).
+➡️ Start with [`Linux/README.md`](Linux/README.md). The original Lab 1 Windows captures and
+the first Linux practical are in [`Screenshots/original/`](Screenshots/original/).
 
 ## Q2 — Bash automation scripts
 
@@ -112,7 +114,8 @@ Every script was executed and its console output committed, for example
 policy deleting the oldest archive on the fourth run.
 
 ➡️ Read [`ShellScripts/README.md`](ShellScripts/README.md) or reproduce everything with
-`./run_all.sh`.
+`./run_all.sh`. The original Lab 2 terminal captures are in
+[`Screenshots/original/`](Screenshots/original/).
 
 ## Q3 — API interaction with Python
 
@@ -129,7 +132,8 @@ limits, 404s, timeouts and malformed payloads, then writes the raw responses and
 summary. The committed [`github_response.json`](API/github_response.json) is the real
 response from 3 December 2026.
 
-➡️ Read [`API/README.md`](API/README.md).
+➡️ Read [`API/README.md`](API/README.md). The original API workspace capture is in
+[`Screenshots/original/`](Screenshots/original/).
 
 ## Q4 — Professional portfolio
 
@@ -188,6 +192,7 @@ resume PDF. The API script uses the Python standard library, so it needs no pack
 | Learning roadmap | [`Portfolio/learning_roadmap.md`](Portfolio/learning_roadmap.md) |
 | Full capstone report | [`docs/DeveloperPortfolio_Capstone_Report.pdf`](docs/DeveloperPortfolio_Capstone_Report.pdf) |
 | Screenshots | [`Screenshots/`](Screenshots/) |
+| Original lab captures | [`Screenshots/original/`](Screenshots/original/) |
 
 ## Skills demonstrated
 

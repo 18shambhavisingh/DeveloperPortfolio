@@ -751,6 +751,10 @@ def conclusion_story():
 │   ├── generate_resume.py
 │   └── learning_roadmap.md
 ├── Screenshots/
+│   ├── linux_system_info_*.png
+│   ├── linux_commands_*.png
+│   ├── github_profile.png
+│   └── original/            original lab captures
 └── docs/
     ├── generate_report.py
     └── DeveloperPortfolio_Capstone_Report.pdf"""
@@ -798,6 +802,100 @@ def conclusion_story():
         ),
         Spacer(1, 8),
         Paragraph(f"Repository: {REPO}", S["caption"]),
+        PageBreak(),
+    ]
+    return story
+
+
+def originals_story():
+    """Appendix with the screenshots captured during the original lab submissions."""
+    orig = ROOT / "Screenshots" / "original"
+    story = [
+        Paragraph("7 &nbsp; Appendix — Original Lab Screenshots", S["h1"]),
+        rule(),
+        Paragraph(
+            "The images in this appendix are the original captures from the Lab 1 and Lab 2 "
+            "submissions, reproduced at full size. They are the raw evidence behind the "
+            "regenerated material in sections 2–4: the machine was inspected on Windows first, "
+            "then the same work was repeated on Ubuntu inside WSL2 so every command could be "
+            "captured as text.",
+            S["lead"],
+        ),
+        Paragraph("7.1 &nbsp; Q1 — Windows system information (Lab 1)", S["h2"]),
+        Paragraph(
+            "The first submission documented the host machine through the Windows Settings and "
+            "Task Manager, which reports the same hardware that <font face='Courier'>lscpu</font> "
+            "and <font face='Courier'>free</font> later showed inside Linux.",
+            S["body"],
+        ),
+    ]
+    story += [
+        two_up(
+            figure(orig / "q1_windows_system_about.png", 84, "Figure 7 — System > About: device name, CPU, RAM, storage"),
+            figure(orig / "q1_windows_task_manager_cpu.png", 84, "Figure 8 — Task Manager: CPU utilisation and cores"),
+        ),
+        Spacer(1, 4),
+        two_up(
+            figure(orig / "q1_windows_task_manager_memory.png", 84, "Figure 9 — Task Manager: memory composition"),
+            figure(orig / "q1_windows_task_manager_disk.png", 84, "Figure 10 — Task Manager: disk activity and capacity"),
+        ),
+        Spacer(1, 4),
+        *figure(orig / "q1_windows_processes.png", 110, "Figure 11 — Running processes with CPU, memory, disk and network use"),
+        PageBreak(),
+    ]
+    story.append(
+        KeepTogether(
+            [
+                Paragraph("7.2 &nbsp; Q1 — Linux practical and WSL setup", S["h2"]),
+                Paragraph(
+                    "The Linux practical introduced directory creation and file operations, and "
+                    "the WSL installation screenshot records the step that made a real Ubuntu "
+                    "environment available on the same laptop.",
+                    S["body"],
+                ),
+                two_up(
+                    figure(orig / "q1_linux_basic_commands.png", 84, "Figure 12 — Original Linux practical: echo, cat, cp, mv, mkdir, ls"),
+                    figure(orig / "q1_wsl_installation.png", 84, "Figure 13 — Installing WSL and the Virtual Machine Platform"),
+                ),
+            ]
+        )
+    )
+    story.append(Spacer(1, 8))
+    story.append(
+        KeepTogether(
+            [
+                Paragraph("7.3 &nbsp; Q2 — Shell scripting lab (Lab 2)", S["h2"]),
+                Paragraph(
+                    "Lab 2 created the <font face='Courier'>cse103_lab/LAB2</font> workspace and "
+                    "six scripts. These captures show the directory tree and the navigation "
+                    "commands that the rewritten scripts in "
+                    "<font face='Courier'>ShellScripts/</font> build on.",
+                    S["body"],
+                ),
+                two_up(
+                    figure(orig / "q2_lab2_directory_structure.png", 84, "Figure 14 — Lab 2 workspace created with mkdir -p and listed with ls -R"),
+                    figure(orig / "q2_lab2_file_navigation.png", 84, "Figure 15 — ls -la, cd and pwd across the Lab 2 folders"),
+                ),
+            ]
+        )
+    )
+    story.append(PageBreak())
+    story += [
+        Paragraph("7.4 &nbsp; Q3 — API workspace", S["h2"]),
+        Paragraph(
+            "The API exercise started in a local <font face='Courier'>DeveloperPortfolio/API</font> "
+            "folder before the response files existed. The capture records that first inspection, "
+            "which is why <font face='Courier'>github_response.json</font> is reported as missing.",
+            S["body"],
+        ),
+        Spacer(1, 2),
+        *figure(orig / "q3_api_directory_check.png", 150, "Figure 16 — Inspecting the API folder before the first successful fetch"),
+        Spacer(1, 8),
+        Paragraph(
+            "All ten images are committed under <font face='Courier'>Screenshots/original/</font> "
+            "so the original submission can be compared directly with the regenerated output.",
+            S["caption"],
+        ),
     ]
     return story
 
@@ -825,6 +923,7 @@ def build():
     story += api_story()
     story += portfolio_story()
     story += conclusion_story()
+    story += originals_story()
 
     doc.multiBuild(story)
     print(f"Wrote {OUTPUT}")
