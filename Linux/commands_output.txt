@@ -1,49 +1,113 @@
-total 48
-drwxr-x--- 7 shambhavi_18 shambhavi_18 4096 Dec  1 19:57 .
+Linux command evidence - captured 2026-12-03 06:04:21 UTC
+Environment: DESKTOP-JG1MNQ0
+============================================================
+
+$ pwd
+/mnt/c/Users/SHAMBHAVI/OneDrive/Documents/DeveloperPortfolio
+
+$ whoami
+shambhavi_18
+
+$ hostname
+DESKTOP-JG1MNQ0
+
+$ uname -a
+Linux DESKTOP-JG1MNQ0 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026 x86_64 GNU/Linux
+
+$ head -4 /etc/os-release
+PRETTY_NAME="Ubuntu 26.04.1 LTS"
+NAME="Ubuntu"
+VERSION_ID="26.04"
+VERSION="26.04.1 LTS (Resolute Raccoon)"
+
+$ lscpu | grep -E 'Architecture|Model name|^CPU\(s\)|Thread|Core\(s\) per socket'
+Architecture:                            x86_64
+CPU(s):                                  16
+Model name:                              Intel(R) Core(TM) 7 240H
+Thread(s) per core:                      2
+Core(s) per socket:                      8
+
+$ free -h
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       623Mi       6.6Gi       4.1Mi       566Mi       7.0Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+$ df -h /
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  1.6G  955G   1% /
+
+$ uptime
+ 06:04:21 up 1 min,  1 user,  load average: 0.65, 0.19, 0.07
+
+$ ls -la ~
+total 60
+drwxr-x--- 8 shambhavi_18 shambhavi_18 4096 Dec  1 21:25 .
 drwxr-xr-x 3 root         root         4096 Dec  1 10:39 ..
--rw------- 1 shambhavi_18 shambhavi_18 3041 Dec  1 20:14 .bash_history
+-rw------- 1 shambhavi_18 shambhavi_18 9265 Dec  1 22:09 .bash_history
 -rw-r--r-- 1 shambhavi_18 shambhavi_18  220 Dec  1 10:39 .bash_logout
 -rw-r--r-- 1 shambhavi_18 shambhavi_18 3771 Dec  1 10:39 .bashrc
 drwxr-x--- 4 shambhavi_18 shambhavi_18 4096 Dec  1 10:41 .cache
 drwxr-x--- 3 shambhavi_18 shambhavi_18 4096 Dec  1 10:41 .config
 -rw-r--r-- 1 shambhavi_18 shambhavi_18  155 Dec  1 19:57 .gitconfig
 drwxr-xr-x 2 shambhavi_18 shambhavi_18 4096 Dec  1 10:41 .landscape
--rw-rw-r-- 1 shambhavi_18 shambhavi_18    0 Dec  1 10:41 .motd_shown
+drwx------ 3 shambhavi_18 shambhavi_18 4096 Dec  1 21:25 .local
+-rw-rw-r-- 1 shambhavi_18 shambhavi_18    0 Dec  3 05:55 .motd_shown
 -rw-r--r-- 1 shambhavi_18 shambhavi_18  807 Dec  1 10:39 .profile
 drwxr-xr-x 8 shambhavi_18 shambhavi_18 4096 Dec  1 19:51 DeveloperPortfolio
 drwxr-xr-x 3 shambhavi_18 shambhavi_18 4096 Dec  1 10:59 Linux_Practical
-shambhavi_18@DESKTOP-JG1MNQ0:~/DeveloperPortfolio$ ps aux | head -10
+
+$ ps aux | head -10
 USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
-root           1  0.0  0.1  24604 15508 ?        Ss   19:04   0:01 /sbin/init
-root           2  0.0  0.0   3820  2520 hvc0     Sl+  19:04   0:00 /init
-root           3  0.0  0.0   3680  2220 hvc0     S+   19:04   0:00 init-watcher
-root           7  0.0  0.0   3820  2292 hvc0     Sl+  19:04   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
-root          50  0.0  0.2  50676 19136 ?        S<s  19:04   0:00 /usr/lib/systemd/systemd-journald
-systemd+      82  0.0  0.1  22416 14396 ?        Ss   19:04   0:00 /usr/lib/systemd/systemd-resolved
-root          89  0.0  0.1  34872 12140 ?        Ss   19:04   0:05 /usr/lib/systemd/systemd-udevd
-root         111  0.0  0.0   2888  1944 ?        Ss   19:04   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
-root         119  0.0  0.0   4472  3140 ?        Ss   19:04   0:00 /usr/sbin/cron -f -P
-shambhavi_18@DESKTOP-JG1MNQ0:~/DeveloperPortfolio$ df -h
-Filesystem      Size  Used Avail Use% Mounted on
-none            3.9G     0  3.9G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
-/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
-none            3.9G  4.0K  3.9G   1% /mnt/wsl
-drivers         447G  113G  334G  26% /usr/lib/wsl/drivers
-/dev/sdd       1007G  1.6G  955G   1% /
-none            3.9G   40K  3.9G   1% /mnt/wslg
-none            3.9G     0  3.9G   0% /usr/lib/wsl/lib
-rootfs          3.9G  3.4M  3.8G   1% /init
-none            3.9G  568K  3.9G   1% /run
-none            3.9G     0  3.9G   0% /run/lock
-none            3.9G     0  3.9G   0% /run/shm
-none            3.9G   80K  3.9G   1% /mnt/wslg/versions.txt
-none            3.9G   80K  3.9G   1% /mnt/wslg/doc
-C:\             447G  113G  334G  26% /mnt/c
-tmpfs           3.9G     0  3.9G   0% /tmp
-none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
-none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
-none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
-tmpfs           780M   12K  780M   1% /run/user/1000
-shambhavi_18@DESKTOP-JG1MNQ0:~/DeveloperPortfolio$ free -h
-               total        used        free      shared  buff/cache   available
-Mem:           7.6Gi       533Mi       7.0Gi       4.2Mi       267Mi       7.1Gi
+root           1  5.7  0.1  24576 15416 ?        Ss   06:04   0:01 /sbin/init
+root           2  0.0  0.0   3820  2524 hvc0     Sl+  06:04   0:00 /init
+root           3  0.0  0.0   3680  2220 hvc0     S+   06:04   0:00 init-watcher
+root           7  0.0  0.0   3820  2292 hvc0     Sl+  06:04   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          50  0.8  0.2  50644 22868 ?        S<s  06:04   0:00 /usr/lib/systemd/systemd-journald
+systemd+      85  0.5  0.1  22416 14504 ?        Ss   06:04   0:00 /usr/lib/systemd/systemd-resolved
+root          94  1.8  0.1  34928 12192 ?        Ss   06:04   0:00 /usr/lib/systemd/systemd-udevd
+root         142  0.2  0.0   2888  1944 ?        Ss   06:04   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         150  0.0  0.0   4472  3156 ?        Ss   06:04   0:00 /usr/sbin/cron -f -P
+
+$ (mkdir -p /tmp/cs103_demo && cd /tmp/cs103_demo && touch notes.txt data.csv image.png)
+
+$ ls -la /tmp/cs103_demo
+total 0
+drwxr-xr-x 2 shambhavi_18 shambhavi_18 100 Dec  3 06:04 .
+drwxrwxrwt 9 root         root         180 Dec  3 06:04 ..
+-rw-r--r-- 1 shambhavi_18 shambhavi_18   0 Dec  3 06:04 data.csv
+-rw-r--r-- 1 shambhavi_18 shambhavi_18   0 Dec  3 06:04 image.png
+-rw-r--r-- 1 shambhavi_18 shambhavi_18   0 Dec  3 06:04 notes.txt
+
+$ cp /tmp/cs103_demo/notes.txt /tmp/cs103_demo/notes_backup.txt
+
+$ mv /tmp/cs103_demo/image.png /tmp/cs103_demo/photo.png
+
+$ grep -n 'bash' ~/.bashrc | head -5
+1:# ~/.bashrc: executed by bash(1) for non-login shells.
+2:# see /usr/share/doc/bash/examples/startup-files (in the package bash-doc)
+12:# See bash(1) for more options
+18:# for setting history length see HISTSIZE and HISTFILESIZE in bash(1)
+101:# ~/.bash_aliases, instead of adding them here directly.
+
+$ chmod 640 /tmp/cs103_demo/notes_backup.txt && ls -l /tmp/cs103_demo
+total 0
+-rw-r--r-- 1 shambhavi_18 shambhavi_18 0 Dec  3 06:04 data.csv
+-rw-r--r-- 1 shambhavi_18 shambhavi_18 0 Dec  3 06:04 notes.txt
+-rw-r----- 1 shambhavi_18 shambhavi_18 0 Dec  3 06:04 notes_backup.txt
+-rw-r--r-- 1 shambhavi_18 shambhavi_18 0 Dec  3 06:04 photo.png
+
+$ find /tmp/cs103_demo -type f
+/tmp/cs103_demo/photo.png
+/tmp/cs103_demo/notes_backup.txt
+/tmp/cs103_demo/data.csv
+/tmp/cs103_demo/notes.txt
+
+$ wc -l ~/.bashrc
+117 /home/shambhavi_18/.bashrc
+
+$ du -sh /tmp/cs103_demo
+0	/tmp/cs103_demo
+
+$ rm -rf /tmp/cs103_demo
+
+--- end of evidence log ---
