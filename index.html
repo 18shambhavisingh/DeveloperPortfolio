@@ -120,14 +120,9 @@
     pre .c { color: #8b9ac4; }
 
     /* Cards and tags */
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 1rem; margin-top: 0.75rem; }
     .card { background: var(--inner); border: 1px solid var(--border); border-radius: 12px; padding: 1.2rem; display: flex; flex-direction: column; }
     .card h3 { margin: 0 0 0.4rem; }
     .card p { font-size: 0.92rem; margin-bottom: 0.7rem; flex: 1; }
-    .tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.75rem; }
-    .tags span { font-size: 0.78rem; color: var(--accent); background: var(--accent-soft); border-radius: 999px; padding: 0.1rem 0.6rem; }
-    .card a.link { text-decoration: none; font-size: 0.9rem; font-weight: 500; }
-    .card a.link:hover { text-decoration: underline; }
 
     .featured { border-left: 4px solid var(--accent); }
     .stats { display: flex; flex-wrap: wrap; gap: 0.5rem 1.4rem; font-size: 0.9rem; color: var(--text); margin: 0.3rem 0 1.1rem; }
@@ -166,7 +161,7 @@
         <a class="btn" href="Portfolio/Shambhavi_Singh_Resume.pdf" target="_blank" rel="noopener">📝 Resume (PDF)</a>
         <a class="btn" href="https://github.com/18shambhavisingh/DeveloperPortfolio" target="_blank" rel="noopener">📁 Repository</a>
         <a class="btn" href="https://github.com/18shambhavisingh" target="_blank" rel="noopener">🐙 GitHub</a>
-        <a class="btn" href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME" target="_blank" rel="noopener">💼 LinkedIn</a>
+        <a class="btn" href="https://www.linkedin.com/in/shambhavi-singh-744801430" target="_blank" rel="noopener">💼 LinkedIn</a>
       </div>
     </header>
 
@@ -315,97 +310,4 @@
           </tbody>
         </table>
       </div>
-      <p>▶️ Every script was executed and its console output committed, for example <code>03_backup_output.txt</code> shows the retention policy deleting the oldest archive on the fourth run.</p>
-      <p>➡️ Read <a href="https://github.com/18shambhavisingh/DeveloperPortfolio/blob/main/ShellScripts/README.md" target="_blank" rel="noopener">ShellScripts/README.md</a> or reproduce everything with <code>./run_all.sh</code>. The original Lab 2 terminal captures are in <code>Screenshots/original/</code>.</p>
-    </section>
-
-    <!-- Q3 -->
-    <section id="q3">
-      <h2>🌐 Q3 &mdash; API Interaction with Python</h2>
-      <p><code>API/fetch_github.py</code> calls two GitHub REST endpoints for my own account:</p>
-<pre>GET https://api.github.com/users/18shambhavisingh
-GET https://api.github.com/users/18shambhavisingh/repos?per_page=100&amp;sort=updated</pre>
-      <p>🔧 It builds the request with the required headers, decodes the JSON, handles <code>403</code> rate limits, <code>404</code>s, timeouts and malformed payloads, then writes the raw responses and a parsed summary. The committed <code>github_response.json</code> is the real response from <strong>3 December 2026</strong>.</p>
-      <p>➡️ Read <a href="https://github.com/18shambhavisingh/DeveloperPortfolio/blob/main/API/README.md" target="_blank" rel="noopener">API/README.md</a>. The original API workspace capture is in <code>Screenshots/original/</code>.</p>
-    </section>
-
-    <!-- Q4 -->
-    <section id="q4">
-      <h2>💼 Q4 &mdash; Professional Portfolio</h2>
-      <p><code>Portfolio/</code> holds the career-facing material:</p>
-      <ul class="plain">
-        <li>📝 <strong>Resume</strong> &mdash; a one-page A4 PDF built with ReportLab, with an editable Markdown copy and the generator script. It covers education, technical skills, four projects and certifications.</li>
-        <li>🗺️ <strong>Learning roadmap</strong> &mdash; six semesters from foundations to industry readiness, with <strong>Track B (Data Science &amp; AI/ML)</strong> as the specialisation, monthly targets, a Student Marks Predictor project and a milestone table.</li>
-        <li>🔗 <strong>Profiles</strong> &mdash; GitHub and LinkedIn URLs, with screenshot evidence in <code>Screenshots/</code>.</li>
-      </ul>
-      <p>➡️ Read <a href="https://github.com/18shambhavisingh/DeveloperPortfolio/blob/main/Portfolio/README.md" target="_blank" rel="noopener">Portfolio/README.md</a>.</p>
-    </section>
-
-    <!-- QUICK START -->
-    <section id="quickstart">
-      <h2>⚡ Quick Start</h2>
-      <p>📥 Clone the repository:</p>
-<pre>git clone https://github.com/18shambhavisingh/DeveloperPortfolio.git
-cd DeveloperPortfolio</pre>
-      <p>🏃 Run each part:</p>
-<pre><span class="c"># Q2 — regenerate the script evidence (uses /tmp only)</span>
-cd ShellScripts &amp;&amp; ./run_all.sh
-
-<span class="c"># Q3 — fetch fresh GitHub API data</span>
-cd ../API &amp;&amp; python fetch_github.py
-
-<span class="c"># Q4 — rebuild the resume PDF</span>
-cd ../Portfolio &amp;&amp; python generate_resume.py
-
-<span class="c"># Full capstone report — rebuild the PDF</span>
-cd ../docs &amp;&amp; python generate_report.py</pre>
-      <p>📋 <strong>Requirements:</strong> Bash 4+, Python 3.8+, and <code>reportlab</code> only if you want to regenerate the resume PDF. The API script uses the Python standard library, so it needs no packages.</p>
-    </section>
-
-    <!-- EVIDENCE INDEX -->
-    <section id="evidence">
-      <h2>🔍 Evidence Index</h2>
-      <div class="scroll">
-        <table>
-          <thead><tr><th>🧾 Evidence</th><th>📍 Location</th></tr></thead>
-          <tbody>
-            <tr><td>Linux system profile</td><td><code>Linux/system_profile.md</code></td></tr>
-            <tr><td>Linux terminal transcript</td><td><code>Linux/commands_output.txt</code></td></tr>
-            <tr><td>Script source code</td><td><code>ShellScripts/</code></td></tr>
-            <tr><td>Script execution logs</td><td><code>ShellScripts/outputs/</code></td></tr>
-            <tr><td>API script</td><td><code>API/fetch_github.py</code></td></tr>
-            <tr><td>Raw API JSON</td><td><code>API/github_response.json</code>, <code>API/repos_response.json</code></td></tr>
-            <tr><td>Resume PDF</td><td><a href="Portfolio/Shambhavi_Singh_Resume.pdf" target="_blank" rel="noopener"><code>Portfolio/Shambhavi_Singh_Resume.pdf</code></a></td></tr>
-            <tr><td>Learning roadmap</td><td><a href="https://github.com/18shambhavisingh/DeveloperPortfolio/blob/main/Portfolio/learning_roadmap.md" target="_blank" rel="noopener"><code>Portfolio/learning_roadmap.md</code></a></td></tr>
-            <tr><td>Full capstone report</td><td><a href="docs/DeveloperPortfolio_Capstone_Report.pdf" target="_blank" rel="noopener"><code>docs/DeveloperPortfolio_Capstone_Report.pdf</code></a></td></tr>
-            <tr><td>Screenshots</td><td><a href="https://github.com/18shambhavisingh/DeveloperPortfolio/tree/main/Screenshots" target="_blank" rel="noopener"><code>Screenshots/</code></a></td></tr>
-            <tr><td>Original lab captures</td><td><code>Screenshots/original/</code></td></tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-
-    <!-- LEARNING OUTCOMES -->
-    <section id="learning">
-      <h2>💡 Learning Outcomes</h2>
-      <p>Building this portfolio showed me how the individual lab skills connect. Linux is where the scripts run, Bash turns repeated work into one command, Python lets me talk to services over HTTP, and Git records every step so the work can be reviewed. Writing the resume and roadmap forced me to describe that work in the language employers use.</p>
-      <p>The main challenge was making the evidence reproducible: instead of pasting output into a document, I wrote a runner (<code>ShellScripts/run_all.sh</code>) that regenerates it, and an API script that can be re-run at any time. 🔁 That habit &mdash; <strong>automate the evidence</strong> &mdash; is the most useful thing I am taking from this course.</p>
-    </section>
-
-    <!-- CONTACT -->
-    <section id="contact">
-      <h2>🤝 Connect</h2>
-      <ul class="contact-list">
-        <li>🐙 <strong>GitHub</strong> <a href="https://github.com/18shambhavisingh" target="_blank" rel="noopener">@18shambhavisingh</a></li>
-        <li>💼 <strong>LinkedIn</strong> <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME" target="_blank" rel="noopener">Shambhavi Singh</a></li>
-        <li>📧 <strong>Email</strong> <a href="mailto:2601060033@krmu.edu.in">2601060033@krmu.edu.in</a></li>
-      </ul>
-    </section>
-
-    <footer>
-      <p>Shambhavi Singh &bull; Developer Ecosystem Portfolio &bull; K.R. Mangalam University, Gurugram</p>
-    </footer>
-
-  </div>
-</body>
-</html>
+      <p>▶️ Every script was executed and its console output committed, for example
