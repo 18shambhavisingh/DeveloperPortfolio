@@ -61,7 +61,7 @@ DeveloperPortfolio/
     ├── linux_system_info_*.png
     ├── linux_commands_*.png
     ├── github_profile.png
-    ├── linkedin_profile.png      ← added before submission
+    ├── linkedin_profile.png
     └── original/                 original Lab 1–3 captures (full size)
 ```
 

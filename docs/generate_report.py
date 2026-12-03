@@ -705,7 +705,13 @@ def portfolio_story():
             ],
             [30 * mm, TEXT_WIDTH - 30 * mm],
         ),
-        Spacer(1, 8),
+        Spacer(1, 6),
+        *figure(
+            ROOT / "Screenshots" / "linkedin_profile.png",
+            120,
+            "Figure 7 — Public LinkedIn profile",
+        ),
+        Spacer(1, 6),
         Paragraph("5.5 &nbsp; Portfolio evidence", S["h2"]),
         data_table(
             [
@@ -714,7 +720,7 @@ def portfolio_story():
                 ["Resume source + generator", "Portfolio/resume_source.md, generate_resume.py", "Committed"],
                 ["Learning roadmap", "Portfolio/learning_roadmap.md", "Committed"],
                 ["GitHub profile", "Screenshots/github_profile.png", "Committed"],
-                ["LinkedIn profile", LINKEDIN, "Live"],
+                ["LinkedIn profile", "Screenshots/linkedin_profile.png", "Committed"],
             ],
             [40 * mm, TEXT_WIDTH - 65 * mm, 25 * mm],
         ),
@@ -831,16 +837,16 @@ def originals_story():
     ]
     story += [
         two_up(
-            figure(orig / "q1_windows_system_about.png", 84, "Figure 7 — System > About: device name, CPU, RAM, storage"),
-            figure(orig / "q1_windows_task_manager_cpu.png", 84, "Figure 8 — Task Manager: CPU utilisation and cores"),
+            figure(orig / "q1_windows_system_about.png", 84, "Figure 8 — System > About: device name, CPU, RAM, storage"),
+            figure(orig / "q1_windows_task_manager_cpu.png", 84, "Figure 9 — Task Manager: CPU utilisation and cores"),
         ),
         Spacer(1, 4),
         two_up(
-            figure(orig / "q1_windows_task_manager_memory.png", 84, "Figure 9 — Task Manager: memory composition"),
-            figure(orig / "q1_windows_task_manager_disk.png", 84, "Figure 10 — Task Manager: disk activity and capacity"),
+            figure(orig / "q1_windows_task_manager_memory.png", 84, "Figure 10 — Task Manager: memory composition"),
+            figure(orig / "q1_windows_task_manager_disk.png", 84, "Figure 11 — Task Manager: disk activity and capacity"),
         ),
         Spacer(1, 4),
-        *figure(orig / "q1_windows_processes.png", 110, "Figure 11 — Running processes with CPU, memory, disk and network use"),
+        *figure(orig / "q1_windows_processes.png", 110, "Figure 12 — Running processes with CPU, memory, disk and network use"),
         PageBreak(),
     ]
     story.append(
@@ -854,8 +860,8 @@ def originals_story():
                     S["body"],
                 ),
                 two_up(
-                    figure(orig / "q1_linux_basic_commands.png", 84, "Figure 12 — Original Linux practical: echo, cat, cp, mv, mkdir, ls"),
-                    figure(orig / "q1_wsl_installation.png", 84, "Figure 13 — Installing WSL and the Virtual Machine Platform"),
+                    figure(orig / "q1_linux_basic_commands.png", 84, "Figure 13 — Original Linux practical: echo, cat, cp, mv, mkdir, ls"),
+                    figure(orig / "q1_wsl_installation.png", 84, "Figure 14 — Installing WSL and the Virtual Machine Platform"),
                 ),
             ]
         )
@@ -873,8 +879,8 @@ def originals_story():
                     S["body"],
                 ),
                 two_up(
-                    figure(orig / "q2_lab2_directory_structure.png", 84, "Figure 14 — Lab 2 workspace created with mkdir -p and listed with ls -R"),
-                    figure(orig / "q2_lab2_file_navigation.png", 84, "Figure 15 — ls -la, cd and pwd across the Lab 2 folders"),
+                    figure(orig / "q2_lab2_directory_structure.png", 84, "Figure 15 — Lab 2 workspace created with mkdir -p and listed with ls -R"),
+                    figure(orig / "q2_lab2_file_navigation.png", 84, "Figure 16 — ls -la, cd and pwd across the Lab 2 folders"),
                 ),
             ]
         )
@@ -889,7 +895,7 @@ def originals_story():
             S["body"],
         ),
         Spacer(1, 2),
-        *figure(orig / "q3_api_directory_check.png", 150, "Figure 16 — Inspecting the API folder before the first successful fetch"),
+        *figure(orig / "q3_api_directory_check.png", 150, "Figure 17 — Inspecting the API folder before the first successful fetch"),
         Spacer(1, 8),
         Paragraph(
             "All ten images are committed under <font face='Courier'>Screenshots/original/</font> "

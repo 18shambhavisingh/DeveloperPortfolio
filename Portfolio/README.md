@@ -66,8 +66,7 @@ in the roadmap.
 - Skills listed: Python, HTML, CSS, Linux, Bash/Shell Scripting, NumPy, Git, GitHub,
   VS Code, Markdown
 
-**Screenshot:** save it as `Screenshots/linkedin_profile.png` before submission — see
-[`../Screenshots/README.md`](../Screenshots/README.md) for the two-step instruction.
+**Screenshot:** [`../Screenshots/linkedin_profile.png`](../Screenshots/linkedin_profile.png)
 
 ## Evidence checklist
 
@@ -78,4 +77,4 @@ in the roadmap.
 | Six-semester roadmap committed | ✅ Done |
 | GitHub profile URL and screenshot | ✅ Done |
 | LinkedIn profile URL | ✅ Done |
-| LinkedIn profile screenshot | ⬜ To add before submission |
+| LinkedIn profile screenshot | ✅ Done |

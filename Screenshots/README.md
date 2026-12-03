@@ -33,7 +33,7 @@ The scripts and their exact console output are committed as text:
 | Image | What it shows |
 | --- | --- |
 | [`github_profile.png`](github_profile.png) | Public GitHub profile: photo, bio, company, location and repository list |
-| `linkedin_profile.png` | LinkedIn profile screenshot — **to be added before submission** |
+| [`linkedin_profile.png`](linkedin_profile.png) | Public LinkedIn profile: photo, headline, About section, location and university |
 
 ## Original lab screenshots
 
@@ -54,14 +54,5 @@ are also reproduced in [Appendix 7 of the capstone report](../docs/DeveloperPort
 | [`original/q2_lab2_file_navigation.png`](original/q2_lab2_file_navigation.png) | Lab 2 — Q2 | `ls -la`, `cd` and `pwd` across the Lab 2 folders |
 | [`original/q3_api_directory_check.png`](original/q3_api_directory_check.png) | Lab 3 — Q3 | First inspection of the API folder, before the response file existed |
 
-### Adding the LinkedIn screenshot
-
-1. Open <https://www.linkedin.com/in/shambhavi-singh-744801430> while signed in.
-2. Capture the top of the profile: photo, name, headline, About section and Education.
-3. Save it as `Screenshots/linkedin_profile.png`, then commit:
-
-   ```bash
-   git add Screenshots/linkedin_profile.png
-   git commit -m "docs: add LinkedIn profile screenshot"
-   git push
-   ```
+All four questions now have visual evidence: the Linux, GitHub and LinkedIn captures plus the
+original submission screenshots above.
