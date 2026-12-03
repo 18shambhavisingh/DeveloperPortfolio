@@ -1,32 +1,36 @@
-🎓 Beginner Developer Ecosystem Portfolio — CSE103 CS Fundamentals Capstone
+# 🎓 Developer Ecosystem Portfolio — CSE103 CS Fundamentals Capstone
 
-📄 Download the Full Capstone Report (PDF) — 18 pages covering all four sections, with real evidence, screenshots, and an appendix of original lab captures.
+> 📄 **[Download the full capstone report (PDF)](docs/DeveloperPortfolio_Capstone_Report.pdf)** — 18 pages covering all four sections with the real evidence, screenshots and an appendix of the original lab captures.
 
-👩‍💻 Student: Shambhavi Singh
-🆔 Roll No: 2601060033
-📚 Course: BCA (Artificial Intelligence & Data Science), Section C
-🏫 University: K.R. Mangalam University, Gurugram
+👩‍💻 **Student:** Shambhavi Singh · 🆔 **Roll No:** 2601060033
+📚 **Course:** BCA (Artificial Intelligence & Data Science), Section C
+🏫 **University:** K.R. Mangalam University, Gurugram
 
-🌟 Overview
+---
+
+## 🌟 Overview
 
 This repository is my end-of-semester developer portfolio. It collects the practical work from all four course outcomes (CO1–CO4) in one public, reproducible place:
 
-🐧 Linux system documentation
-🛠️ Four working Bash automation scripts with real run logs
-🐍 A Python client that consumes the GitHub REST API
-💼 Professional material that turns this work into a career asset — resume, learning roadmap, GitHub profile, and LinkedIn profile
+- 🐧 Linux system documentation
+- 🛠️ Four working Bash automation scripts with real run logs
+- 🐍 A Python client that consumes the GitHub REST API
+- 💼 Professional material that turns that work into a career asset — resume, learning roadmap, GitHub profile and LinkedIn profile
 
-✅ Every result in this repository was produced on a real machine (Ubuntu 26.04.1 LTS on WSL2, Bash 5.3.9, Python 3.12). The command transcript is genuine terminal output, the API JSON is a GitHub response, and the script logs come from actual executions.
+✅ Every result in this repository was produced on a real machine (**Ubuntu 26.04.1 LTS on WSL2, Bash 5.3.9, Python 3.12**). Nothing is a mock-up: the command transcript is genuine terminal output, the API JSON is a live GitHub response, and the script logs come from actual executions.
 
-📁 Repository Structure
-text
+---
+
+## 📁 Repository structure
+
+```
 DeveloperPortfolio/
-├── README.md
-├── Linux/                         Q1 — CO1 | System profile + command outputs
+├── README.md                     ← you are here
+├── Linux/                        Q1 — CO1 | system profile + command outputs
 │   ├── README.md
 │   ├── system_profile.md
 │   └── commands_output.txt
-├── ShellScripts/                  Q2 — CO2 | Bash automation scripts
+├── ShellScripts/                 Q2 — CO2 | Bash automation scripts
 │   ├── README.md
 │   ├── 01_system_info.sh
 │   ├── 02_file_organizer.sh
@@ -34,238 +38,171 @@ DeveloperPortfolio/
 │   ├── 04_disk_monitor.sh
 │   ├── run_all.sh
 │   └── outputs/
-├── API/                           Q3 — CO3 | API response JSON + Python script
+├── API/                          Q3 — CO3 | API response JSON + Python script
 │   ├── README.md
 │   ├── fetch_github.py
 │   ├── github_response.json
 │   ├── repos_response.json
 │   └── api_summary.txt
-├── Portfolio/                     Q4 — CO4 | Resume, roadmap, profile evidence
+├── Portfolio/                    Q4 — CO4 | resume, roadmap, profile evidence
 │   ├── README.md
 │   ├── Shambhavi_Singh_Resume.pdf
 │   ├── resume_source.md
 │   ├── generate_resume.py
 │   └── learning_roadmap.md
-└── Screenshots/
+└── Screenshots/                  supporting screenshots for all sections
     ├── README.md
     ├── linux_system_info_*.png
     ├── linux_commands_*.png
     ├── github_profile.png
     ├── linkedin_profile.png
-    └── original/
-        └── Original Lab 1–3 captures
+    └── original/                 original Lab 1–3 captures (full size)
+```
 
+The `docs/` folder holds the generated capstone report and its build script:
+
+```
 docs/
 ├── generate_report.py
 └── DeveloperPortfolio_Capstone_Report.pdf
+```
 
-🎯 Course Outcome Coverage
-Question	CO	Folder	What It Demonstrates	Evidence
-🐧 Q1	CO1	Linux/	Linux system investigation and shell command fluency	system_profile.md, commands_output.txt, screenshots
-🛠️ Q2	CO2	ShellScripts/	Variables, loops, conditionals, functions, automation	4 executable scripts + real logs
-🌐 Q3	CO3	API/	HTTP requests, JSON parsing, error handling in Python	fetch_github.py, GitHub response JSON
-💼 Q4	CO4	Portfolio/	Professional presentation and career planning	Resume PDF, roadmap, profile screenshots
-🐧 Q1 — Linux Commands and System Documentation
+---
 
-Linux/ documents the environment in two layers:
+## 🎯 Course outcome coverage
 
-🖥️ System Profile
-Ubuntu 26.04.1 LTS
-Kernel 6.18.58.1-microsoft-standard-WSL2
-Intel Core 7 240H (16 logical CPUs)
-7.6 GiB RAM
-2.0 GiB swap
-1007 GB root filesystem
-Standard user: shambhavi_18
+| Question | CO | Folder | What it demonstrates | Evidence |
+|----------|----|--------|----------------------|----------|
+| 🐧 Q1 | CO1 | `Linux/` | Linux system investigation and shell command fluency | `system_profile.md`, `commands_output.txt`, 5 screenshots |
+| 🛠️ Q2 | CO2 | `ShellScripts/` | Variables, loops, conditionals, functions, automation | 4 executable scripts + real logs in `outputs/` |
+| 🌐 Q3 | CO3 | `API/` | HTTP requests, JSON parsing, error handling in Python | `fetch_github.py`, live `github_response.json` |
+| 💼 Q4 | CO4 | `Portfolio/` | Professional presentation and career planning | Resume PDF, roadmap, profile screenshots |
 
-It also includes two binary conversions:
+---
 
-75 → 1001011
-110101 → 53
+## 🐧 Q1 — Linux commands and system documentation
 
-The documentation also explains why computers use binary.
+`Linux/` documents the environment in two layers:
 
-📜 Command Transcript
+- 🖥️ **System profile** — Ubuntu 26.04.1 LTS, kernel `6.18.58.1-microsoft-standard-WSL2`, Intel Core 7 240H (16 logical CPUs), 7.6 GiB RAM, 2.0 GiB swap, 1007 GB root filesystem, standard user `shambhavi_18`. It also includes two binary conversions (`75 → 1001011`, `110101 → 53`) and an explanation of why computers use binary.
+- 📜 **Command transcript** — 20+ commands covering navigation (`pwd`), identity (`whoami`, `hostname`), system inspection (`uname`, `lscpu`, `free`, `df`, `uptime`, `ps`), file operations (`mkdir`, `touch`, `cp`, `mv`, `find`), search (`grep`) and permissions (`chmod 640`), each with its real output.
 
-20+ commands covering:
+➡️ Start with [`Linux/README.md`](Linux/README.md). The original Lab 1 Windows captures and the first Linux practical are in `Screenshots/original/`.
 
-Navigation: pwd
-Identity: whoami, hostname
-System inspection: uname, lscpu, free, df, uptime, ps
-File operations: mkdir, touch, cp, mv, find
-Search: grep
-Permissions: chmod 640
+---
 
-➡️ Start with Linux/README.md.
+## 🛠️ Q2 — Bash automation scripts
 
-Original Lab 1 Windows captures and the first Linux practical are available in Screenshots/original/.
+`ShellScripts/` contains four independent tools and a runner:
 
-🛠️ Q2 — Bash Automation Scripts
+| Script | What it does | Notable concepts |
+|--------|--------------|------------------|
+| 📊 `01_system_info.sh` | Formatted system report | command substitution, `printf`, `awk` |
+| 🗂️ `02_file_organizer.sh` | Sorts files into folders by type, with `--dry-run` | `case`, `while read`, associative arrays |
+| 💾 `03_backup.sh` | Timestamped `tar.gz` backup with retention policy | `date`, `tar`, array slicing |
+| 📈 `04_disk_monitor.sh` | Disk threshold check with log and exit codes | `df` parsing, comparisons, `exit` |
 
-ShellScripts/ contains four independent automation tools and a runner.
+▶️ Every script was executed and its console output committed, for example `03_backup_output.txt` shows the retention policy deleting the oldest archive on the fourth run.
 
-Script	Functionality	Concepts Demonstrated
-📊 01_system_info.sh	Generates a formatted system report	Command substitution, printf, awk
-🗂️ 02_file_organizer.sh	Sorts files into folders by type, with --dry-run	case, while read, associative arrays
-💾 03_backup.sh	Creates timestamped tar.gz backups with retention policy	date, tar, array slicing
-📈 04_disk_monitor.sh	Checks disk thresholds with logs and exit codes	df parsing, comparisons, exit
-▶️ Execution Evidence
+➡️ Read [`ShellScripts/README.md`](ShellScripts/README.md) or reproduce everything with `./run_all.sh`. The original Lab 2 terminal captures are in `Screenshots/original/`.
 
-Every script was executed, and its console output was committed.
+---
 
-For example, 03_backup_output.txt demonstrates the retention policy deleting the oldest archive on the fourth run.
+## 🌐 Q3 — API interaction with Python
 
-➡️ Read ShellScripts/README.md or reproduce the results using:
+`API/fetch_github.py` calls two GitHub REST endpoints for my own account:
 
-bash
-./run_all.sh
-
-
-Original Lab 2 terminal captures are available in Screenshots/original/.
-
-🌐 Q3 — API Interaction with Python
-
-API/fetch_github.py calls two GitHub REST API endpoints for my GitHub account.
-
-API Endpoints
-
-1. User Information
-
-text
+```
 GET https://api.github.com/users/18shambhavisingh
-
-
-2. Repository Information
-
-text
 GET https://api.github.com/users/18shambhavisingh/repos?per_page=100&sort=updated
+```
 
-🔧 Features
-Builds HTTP requests with the required headers.
-Decodes JSON responses.
-Handles 403 rate limits.
-Handles 404 errors.
-Handles request timeouts.
-Handles malformed JSON payloads.
-Saves raw API responses and a parsed summary.
+🔧 It builds the request with the required headers, decodes the JSON, handles `403` rate limits, `404`s, timeouts and malformed payloads, then writes the raw responses and a parsed summary. The committed `github_response.json` is the real response from **3 December 2026**.
 
-The committed github_response.json contains the GitHub API response captured on 3 December 2026.
+➡️ Read [`API/README.md`](API/README.md). The original API workspace capture is in `Screenshots/original/`.
 
-➡️ Read API/README.md.
+---
 
-The original API workspace capture is available in Screenshots/original/.
+## 💼 Q4 — Professional portfolio
 
-💼 Q4 — Professional Portfolio
+`Portfolio/` holds the career-facing material:
 
-Portfolio/ contains career-oriented materials developed as part of the capstone.
+- 📝 **Resume** — a one-page A4 PDF built with ReportLab, with an editable Markdown copy and the generator script. It covers education, technical skills, four projects and certifications.
+- 🗺️ **Learning roadmap** — six semesters from foundations to industry readiness, with **Track B (Data Science & AI/ML)** as the specialisation, monthly targets, a Student Marks Predictor project and a milestone table.
+- 🔗 **Profiles** — GitHub and LinkedIn URLs, with screenshot evidence in `Screenshots/`.
 
-📝 Resume
-One-page A4 PDF built using ReportLab.
-Editable Markdown source.
-Python resume generator.
-Education, technical skills, four projects, and certifications.
-🗺️ Learning Roadmap
+➡️ Read [`Portfolio/README.md`](Portfolio/README.md).
 
-A six-semester learning roadmap covering:
+---
 
-Foundations of computer science.
-Programming and problem-solving.
-Data Science and AI/ML specialisation (Track B).
-Monthly learning targets.
-Student Marks Predictor project.
-Milestone table and industry-readiness goals.
-🔗 Professional Profiles
-GitHub profile.
-LinkedIn profile.
-Screenshot evidence available in Screenshots/.
+## ⚡ Quick start
 
-➡️ Read Portfolio/README.md.
+📥 Clone the repository:
 
-⚡ Quick Start
-📥 Clone the Repository
-bash
+```bash
 git clone https://github.com/18shambhavisingh/DeveloperPortfolio.git
-
 cd DeveloperPortfolio
+```
 
-🏃 Run Each Part
+🏃 Run each part:
 
-Q2 — Regenerate Bash Script Evidence
+```bash
+# Q2 — regenerate the script evidence (uses /tmp only)
+cd ShellScripts && ./run_all.sh
 
-bash
-cd ShellScripts
-./run_all.sh
+# Q3 — fetch fresh GitHub API data
+cd ../API && python fetch_github.py
 
+# Q4 — rebuild the resume PDF
+cd ../Portfolio && python generate_resume.py
 
-Q3 — Fetch Fresh GitHub API Data
+# Full capstone report — rebuild the PDF
+cd ../docs && python generate_report.py
+```
 
-bash
-cd ../API
-python fetch_github.py
+📋 **Requirements:** Bash 4+, Python 3.8+, and `reportlab` only if you want to regenerate the resume PDF. The API script uses the Python standard library, so it needs no packages.
 
+---
 
-Q4 — Rebuild the Resume PDF
+## 🔍 Evidence index
 
-bash
-cd ../Portfolio
-python generate_resume.py
+| 🧾 Evidence | 📍 Location |
+|-------------|-------------|
+| Linux system profile | `Linux/system_profile.md` |
+| Linux terminal transcript | `Linux/commands_output.txt` |
+| Script source code | `ShellScripts/` |
+| Script execution logs | `ShellScripts/outputs/` |
+| API script | `API/fetch_github.py` |
+| Raw API JSON | `API/github_response.json`, `API/repos_response.json` |
+| Resume PDF | `Portfolio/Shambhavi_Singh_Resume.pdf` |
+| Learning roadmap | `Portfolio/learning_roadmap.md` |
+| Full capstone report | `docs/DeveloperPortfolio_Capstone_Report.pdf` |
+| Screenshots | `Screenshots/` |
+| Original lab captures | `Screenshots/original/` |
 
+---
 
-Full Capstone Report — Rebuild the PDF
+## 🧰 Skills demonstrated
 
-bash
-cd ../docs
-python generate_report.py
+- 🐧 **Operating systems:** Linux navigation, process and resource inspection, file permissions, WSL2
+- ⚙️ **Automation:** Bash variables, functions, loops, conditionals, argument parsing, exit codes, cron-friendly design
+- 🐍 **Programming:** Python 3, `argparse`, `urllib`, JSON, exception handling
+- 🌿 **Version control:** Git commits with clear messages, GitHub repository structure, Markdown documentation
+- 🌐 **Web/API:** REST requests, headers, JSON parsing, rate-limit handling
+- 💼 **Professional:** resume writing, ATS-friendly formatting, learning roadmap, profile optimisation
 
-📋 Requirements
-Bash 4+
-Python 3.8+
-ReportLab (only required to regenerate the resume PDF)
+---
 
-The API script uses the Python standard library and does not require additional packages.
+## 💡 Learning outcomes
 
-🔍 Evidence Index
-Evidence	Location
-Linux system profile	Linux/system_profile.md
-Linux terminal transcript	Linux/commands_output.txt
-Bash script source code	ShellScripts/
-Script execution logs	ShellScripts/outputs/
-Python API script	API/fetch_github.py
-Raw API JSON	API/github_response.json, API/repos_response.json
-Resume PDF	Portfolio/Shambhavi_Singh_Resume.pdf
-Learning roadmap	Portfolio/learning_roadmap.md
-Full capstone report	docs/DeveloperPortfolio_Capstone_Report.pdf
-Screenshots	Screenshots/
-Original lab captures	Screenshots/original/
-🧰 Skills Demonstrated
-🐧 Operating Systems: Linux navigation, process and resource inspection, file permissions, WSL2.
-⚙️ Automation: Bash variables, functions, loops, conditionals, argument parsing, exit codes, cron-friendly design.
-🐍 Programming: Python 3, argparse, urllib, JSON, exception handling.
-🌿 Version Control: Git commits, GitHub repository structure, Markdown documentation.
-🌐 Web/API: REST requests, HTTP headers, JSON parsing, rate-limit handling.
-💼 Professional Development: Resume writing, ATS-friendly formatting, learning roadmap, profile optimisation.
-💡 Learning Outcomes
+Building this portfolio showed me how the individual lab skills connect. Linux is where the scripts run, Bash turns repeated work into one command, Python lets me talk to services over HTTP, and Git records every step so the work can be reviewed. Writing the resume and roadmap forced me to describe that work in the language employers use.
 
-Building this portfolio showed me how individual lab skills connect.
+The main challenge was making the evidence reproducible: instead of pasting output into a document, I wrote a runner (`ShellScripts/run_all.sh`) that regenerates it, and an API script that can be re-run at any time. 🔁 That habit — **automate the evidence** — is the most useful thing I am taking from this course.
 
-Linux provides the environment where scripts run. Bash transforms repeated tasks into automated processes. Python enables communication with external services through HTTP APIs. Git records changes and makes the work reproducible and reviewable.
+---
 
-Creating the resume and learning roadmap also helped me understand how to present technical skills and academic projects in a professional way.
+## 🤝 Connect
 
-The main challenge was making the evidence reproducible. Instead of simply pasting outputs into a document, I created a runner (ShellScripts/run_all.sh) that regenerates the evidence and an API script that can fetch updated information whenever required.
-
-The most important lesson I learned is to automate the evidence, document the process, and make technical work reproducible. 🔁
-
-🤝 Connect With Me
-
-I welcome opportunities to learn, collaborate, and connect with fellow developers and technology enthusiasts.
-
-🐙 GitHub: @18shambhavisingh
-💼 LinkedIn: Shambhavi Singh — View My LinkedIn Profile
-📧 Email: 2601060033@krmu.edu.in
-
-⭐ Thank you for visiting my Developer Ecosystem Portfolio!
-
-This repository represents my learning journey, practical implementation, and professional development throughout the CSE103 CS Fundamentals course.
-
-Created by Shambhavi Singh | BCA (Artificial Intelligence & Data Science) | K.R. Mangalam University
+- 🐙 **GitHub:** [@18shambhavisingh](https://github.com/18shambhavisingh)
+- 💼 **LinkedIn:** [Shambhavi Singh](https://www.linkedin.com/in/shambhavi-singh-744801430)
+- 📧 **Email:** 2601060033@krmu.edu.in
