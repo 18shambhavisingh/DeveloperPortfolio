@@ -694,7 +694,8 @@ def portfolio_story():
         Paragraph("5.4 &nbsp; LinkedIn profile", S["h2"]),
         Paragraph(
             "LinkedIn carries the same positioning for a non-technical audience: a professional "
-            "photo, a headline, an About section, education and listed skills.",
+            "photo, a headline, an About section, education and listed skills. The capture below "
+            "is the profile screenshot supplied for this submission on 3 December 2026.",
             S["body"],
         ),
         data_table(
@@ -711,7 +712,7 @@ def portfolio_story():
         *figure(
             ROOT / "Screenshots" / "linkedin_profile.png",
             120,
-            "Figure 7 — Public LinkedIn profile",
+            "Figure 7 — Public LinkedIn profile (captured 3 December 2026)",
         ),
         Spacer(1, 6),
         Paragraph("5.5 &nbsp; Portfolio evidence", S["h2"]),

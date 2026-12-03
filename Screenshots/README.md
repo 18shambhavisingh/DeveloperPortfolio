@@ -33,7 +33,7 @@ The scripts and their exact console output are committed as text:
 | Image | What it shows |
 | --- | --- |
 | [`github_profile.png`](github_profile.png) | Public GitHub profile: photo, bio, company, location and repository list |
-| [`linkedin_profile.png`](linkedin_profile.png) | Public LinkedIn profile: photo, headline, About section, location and university |
+| [`linkedin_profile.png`](linkedin_profile.png) | Public LinkedIn profile: photo, headline, About section, location and university (captured 3 December 2026) |
 
 ## Original lab screenshots
 
