@@ -1,0 +1,25 @@
+GitHub API summary
+============================================================
+Fetched at      : 2026-12-03 06:07:16 UTC
+Profile         : https://github.com/18shambhavisingh
+Name            : Shambhavi Singh
+Username        : 18shambhavisingh
+Bio             : BCA AI & DS Student | K.R. Mangalam University | Python | HTML | CSS | Git | GitHub
+Company         : Kr Mangalam University, Sohna 
+Location        : Gurugram, Haryana 
+Public repos    : 4
+Followers       : 2
+Following       : 2
+Account created : 2026-11-11T08:01:25Z
+Languages used  : HTML, Python
+
+Most recently active / most starred repositories
+------------------------------------------------------------
+- trackup-productivity-system  [Python]  stars=0  updated=2026-12-02T17:04:07Z
+    Track Up - integrated Python productivity management system with pandas analytics, labelled charts, automated tests, and reproducible evidence.
+- DeveloperPortfolio  [Python]  stars=0  updated=2026-12-01T21:32:47Z
+- CampusMart_Capstone  [HTML]  stars=0  updated=2026-11-29T11:10:42Z
+    Synthetic retail analytics, visualization and feature engineering capstone
+- 18shambhaviSingh  [no language]  stars=0  updated=2026-11-23T16:44:08Z
+
+Data source: GitHub REST API v3 (https://api.github.com)
