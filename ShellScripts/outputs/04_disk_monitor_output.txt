@@ -1,0 +1,13 @@
+===== 04_disk_monitor.sh =====
+
+$ ./04_disk_monitor.sh 95 / /tmp/tmp.mAwokwWChU/disk_monitor.log
+[2026-12-03 06:06:21] OK | Disk usage 1% is below the 95% threshold (955G free). | target=/
+exit code: 0
+
+$ ./04_disk_monitor.sh 1 / /tmp/tmp.mAwokwWChU/disk_monitor.log
+[2026-12-03 06:06:21] WARNING | Disk usage 1% is at or above the 1% threshold (955G free). | target=/
+exit code: 1
+
+$ cat /tmp/tmp.mAwokwWChU/disk_monitor.log
+[2026-12-03 06:06:21] OK | Disk usage 1% is below the 95% threshold (955G free). | target=/
+[2026-12-03 06:06:21] WARNING | Disk usage 1% is at or above the 1% threshold (955G free). | target=/

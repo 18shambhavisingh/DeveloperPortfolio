@@ -1,0 +1,27 @@
+===== 03_backup.sh =====
+
+$ ./03_backup.sh /tmp/tmp.mAwokwWChU/project /tmp/tmp.mAwokwWChU/backups 3   # run 1
+Backup created: /tmp/tmp.mAwokwWChU/backups/backup_project_20261203_060616.tar.gz (4.0K)
+Retention policy: keep the newest 3 archive(s)
+Total archives now in /tmp/tmp.mAwokwWChU/backups: 1
+
+$ ./03_backup.sh /tmp/tmp.mAwokwWChU/project /tmp/tmp.mAwokwWChU/backups 3   # run 2
+Backup created: /tmp/tmp.mAwokwWChU/backups/backup_project_20261203_060617.tar.gz (4.0K)
+Retention policy: keep the newest 3 archive(s)
+Total archives now in /tmp/tmp.mAwokwWChU/backups: 2
+
+$ ./03_backup.sh /tmp/tmp.mAwokwWChU/project /tmp/tmp.mAwokwWChU/backups 3   # run 3
+Backup created: /tmp/tmp.mAwokwWChU/backups/backup_project_20261203_060618.tar.gz (4.0K)
+Retention policy: keep the newest 3 archive(s)
+Total archives now in /tmp/tmp.mAwokwWChU/backups: 3
+
+$ ./03_backup.sh /tmp/tmp.mAwokwWChU/project /tmp/tmp.mAwokwWChU/backups 3   # run 4
+Backup created: /tmp/tmp.mAwokwWChU/backups/backup_project_20261203_060619.tar.gz (4.0K)
+Retention policy: keep the newest 3 archive(s)
+Removed old backup: /tmp/tmp.mAwokwWChU/backups/backup_project_20261203_060616.tar.gz
+Total archives now in /tmp/tmp.mAwokwWChU/backups: 3
+
+$ ls -1 /tmp/tmp.mAwokwWChU/backups
+backup_project_20261203_060617.tar.gz
+backup_project_20261203_060618.tar.gz
+backup_project_20261203_060619.tar.gz

@@ -1,0 +1,17 @@
+===== 01_system_info.sh =====
+
+------------------------------------------------------------
+REPORT       Linux System Information
+Generated    03 December 2026, 06:06:14 UTC
+Hostname     DESKTOP-JG1MNQ0
+------------------------------------------------------------
+OS           Ubuntu 26.04.1 LTS
+Kernel       6.18.58.1-microsoft-standard-WSL2
+Architecture x86_64
+CPU          Intel(R) Core(TM) 7 240H (16 logical CPUs)
+Memory       7.6Gi total, 6.9Gi available
+Disk (/)     1.6G of 1007G used (1%)
+Uptime       0 minutes
+User         shambhavi_18
+------------------------------------------------------------
+Privileges   standard user (use sudo for admin tasks)

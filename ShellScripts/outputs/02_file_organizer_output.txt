@@ -1,0 +1,52 @@
+===== 02_file_organizer.sh =====
+
+$ ./02_file_organizer.sh --dry-run /tmp/tmp.mAwokwWChU/files
+Organising: /tmp/tmp.mAwokwWChU/files (dry run)
+------------------------------------------------------------
+[dry-run] README                       -> other/
+[dry-run] archive.zip                  -> archives/
+[dry-run] index.html                   -> code/
+[dry-run] app.py                       -> code/
+[dry-run] banner.jpg                   -> images/
+[dry-run] photo.png                    -> images/
+[dry-run] marks.csv                    -> documents/
+[dry-run] revision.md                  -> documents/
+[dry-run] notes.txt                    -> documents/
+------------------------------------------------------------
+Files processed: 9
+  documents    3
+  code         2
+  images       2
+  archives     1
+  other        1
+
+$ ./02_file_organizer.sh /tmp/tmp.mAwokwWChU/files
+Organising: /tmp/tmp.mAwokwWChU/files
+------------------------------------------------------------
+README                       -> other/
+archive.zip                  -> archives/
+index.html                   -> code/
+app.py                       -> code/
+banner.jpg                   -> images/
+photo.png                    -> images/
+marks.csv                    -> documents/
+revision.md                  -> documents/
+notes.txt                    -> documents/
+------------------------------------------------------------
+Files processed: 9
+  documents    3
+  code         2
+  images       2
+  archives     1
+  other        1
+
+$ find /tmp/tmp.mAwokwWChU/files -type f | sort
+/tmp/tmp.mAwokwWChU/files/archives/archive.zip
+/tmp/tmp.mAwokwWChU/files/code/app.py
+/tmp/tmp.mAwokwWChU/files/code/index.html
+/tmp/tmp.mAwokwWChU/files/documents/marks.csv
+/tmp/tmp.mAwokwWChU/files/documents/notes.txt
+/tmp/tmp.mAwokwWChU/files/documents/revision.md
+/tmp/tmp.mAwokwWChU/files/images/banner.jpg
+/tmp/tmp.mAwokwWChU/files/images/photo.png
+/tmp/tmp.mAwokwWChU/files/other/README
