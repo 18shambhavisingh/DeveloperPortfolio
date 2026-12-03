@@ -310,4 +310,80 @@
           </tbody>
         </table>
       </div>
-      <p>▶️ Every script was executed and its console output committed, for example
+      <p>▶️ Every script was executed and its console output committed, for example <code>03_backup_output.txt</code> shows the retention policy deleting the oldest archive on the fourth run.</p>
+      <p>➡️ Read <a href="https://github.com/18shambhavisingh/DeveloperPortfolio/blob/main/ShellScripts/README.md" target="_blank" rel="noopener">ShellScripts/README.md</a> or reproduce everything with <code>./run_all.sh</code>. The original Lab 2 terminal captures are in <code>Screenshots/original/</code>.</p>
+    </section>
+
+    <!-- Q3 -->
+    <section id="q3">
+      <h2>🌐 Q3 — API Interaction with Python</h2>
+      <p><code>API/fetch_github.py</code> calls two GitHub REST endpoints for my own account:</p>
+<pre>GET https://api.github.com/users/18shambhavisingh
+GET https://api.github.com/users/18shambhavisingh/repos?per_page=100&amp;sort=updated</pre>
+      <p>🔧 It builds the request with the required headers, decodes the JSON, handles <code>403</code> rate limits, <code>404</code>s, timeouts and malformed payloads, then writes the raw responses and a parsed summary. The committed <code>github_response.json</code> is the real response from <strong>3 December 2026</strong>.</p>
+      <p>➡️ Read <a href="https://github.com/18shambhavisingh/DeveloperPortfolio/blob/main/API/README.md" target="_blank" rel="noopener">API/README.md</a>. The original API workspace capture is in <code>Screenshots/original/</code>.</p>
+    </section>
+
+    <!-- Q4 -->
+    <section id="q4">
+      <h2>💼 Q4 — Professional Portfolio</h2>
+      <ul class="plain">
+        <li>📝 <strong>Resume</strong> — a one-page A4 PDF built with ReportLab, with an editable Markdown copy and the generator script.</li>
+        <li>🗺️ <strong>Learning roadmap</strong> — six semesters from foundations to industry readiness, with <strong>Track B (Data Science &amp; AI/ML)</strong>, monthly targets and a Student Marks Predictor project.</li>
+        <li>🔗 <strong>Profiles</strong> — GitHub and LinkedIn URLs with screenshot evidence in <code>Screenshots/</code>.</li>
+      </ul>
+      <p>➡️ Read <a href="https://github.com/18shambhavisingh/DeveloperPortfolio/blob/main/Portfolio/README.md" target="_blank" rel="noopener">Portfolio/README.md</a>.</p>
+    </section>
+
+    <!-- WEBSITE -->
+    <section id="website">
+      <h2>💻 Portfolio Website</h2>
+      <p><code>index.html</code> is a single-file, responsive portfolio page built with semantic HTML and CSS. It presents the four outcomes, the skills matrix, the repository tree and links to the capstone report, resume, GitHub and LinkedIn. It uses system fonts, a dark palette, keyboard-focus styles and <code>prefers-reduced-motion</code>, and needs no build step — open the file directly or publish it through GitHub Pages.</p>
+      <div class="links">
+        <a class="btn btn-primary" href="docs/DeveloperPortfolio_Capstone_Report.pdf" target="_blank" rel="noopener">📄 Capstone report</a>
+        <a class="btn" href="Portfolio/Shambhavi_Singh_Resume.pdf" target="_blank" rel="noopener">📝 Resume</a>
+        <a class="btn" href="https://github.com/18shambhavisingh/DeveloperPortfolio" target="_blank" rel="noopener">📁 Repository</a>
+      </div>
+    </section>
+
+    <!-- EVIDENCE -->
+    <section id="evidence">
+      <h2>🔍 Evidence Index</h2>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>🧾 Evidence</th><th>📍 Location</th></tr></thead>
+          <tbody>
+            <tr><td>Linux system profile</td><td><code>Linux/system_profile.md</code></td></tr>
+            <tr><td>Linux terminal transcript</td><td><code>Linux/commands_output.txt</code></td></tr>
+            <tr><td>Script source and logs</td><td><code>ShellScripts/</code>, <code>ShellScripts/outputs/</code></td></tr>
+            <tr><td>API script and responses</td><td><code>API/fetch_github.py</code>, <code>API/*.json</code></td></tr>
+            <tr><td>Resume and roadmap</td><td><code>Portfolio/</code></td></tr>
+            <tr><td>Full capstone report</td><td><code>docs/DeveloperPortfolio_Capstone_Report.pdf</code></td></tr>
+            <tr><td>Screenshots and original lab captures</td><td><code>Screenshots/</code>, <code>Screenshots/original/</code></td></tr>
+            <tr><td>Portfolio website</td><td><code>index.html</code></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- CONCLUSION -->
+    <section id="conclusion">
+      <h2>💡 Learning Outcomes</h2>
+      <p>Building this portfolio showed how the individual lab skills connect. Linux is where the scripts run, Bash turns repeated work into one command, Python lets the work talk to services over HTTP, and Git records every step so the result can be reviewed. Writing the resume and roadmap forced me to describe that work in the language employers use.</p>
+      <p>The main challenge was making the evidence reproducible: instead of pasting output into a document, I wrote a runner (<code>ShellScripts/run_all.sh</code>) that regenerates it, and an API script that can be re-run at any time. 🔁 That habit — <strong>automate the evidence</strong> — is the most useful thing I am taking from this course.</p>
+    </section>
+
+    <!-- CONNECT -->
+    <section id="connect">
+      <h2>🤝 Connect</h2>
+      <ul class="contact-list">
+        <li><strong>🐙 GitHub</strong> <a href="https://github.com/18shambhavisingh" target="_blank" rel="noopener">@18shambhavisingh</a></li>
+        <li><strong>💼 LinkedIn</strong> <a href="https://www.linkedin.com/in/shambhavi-singh-744801430" target="_blank" rel="noopener">Shambhavi Singh</a></li>
+        <li><strong>📧 Email</strong> 2601060033@krmu.edu.in</li>
+      </ul>
+    </section>
+
+    <footer>🎓 CSE103 CS Fundamentals Lab · K.R. Mangalam University · 2026</footer>
+  </div>
+</body>
+</html>

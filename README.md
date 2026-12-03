@@ -1,6 +1,8 @@
 # 🎓 Developer Ecosystem Portfolio — CSE103 CS Fundamentals Capstone
 
-> 📄 **[Download the full capstone report (PDF)](docs/DeveloperPortfolio_Capstone_Report.pdf)** — 18 pages covering all four sections with the real evidence, screenshots and an appendix of the original lab captures.
+> 📄 **[Download the full capstone report (PDF)](docs/DeveloperPortfolio_Capstone_Report.pdf)** — 20 pages covering all four sections with the real evidence, screenshots, the portfolio website and an appendix of the original lab captures.
+>
+> 🌐 **[Open the portfolio website](index.html)** — a single-file, responsive page presenting the same work.
 
 👩‍💻 **Student:** Shambhavi Singh · 🆔 **Roll No:** 2601060033
 📚 **Course:** BCA (Artificial Intelligence & Data Science), Section C
@@ -26,6 +28,7 @@ This repository is my end-of-semester developer portfolio. It collects the pract
 ```
 DeveloperPortfolio/
 ├── README.md                     ← you are here
+├── index.html                    public portfolio website
 ├── Linux/                        Q1 — CO1 | system profile + command outputs
 │   ├── README.md
 │   ├── system_profile.md
@@ -177,6 +180,7 @@ cd ../docs && python generate_report.py
 | Resume PDF | `Portfolio/Shambhavi_Singh_Resume.pdf` |
 | Learning roadmap | `Portfolio/learning_roadmap.md` |
 | Full capstone report | `docs/DeveloperPortfolio_Capstone_Report.pdf` |
+| Portfolio website | `index.html` |
 | Screenshots | `Screenshots/` |
 | Original lab captures | `Screenshots/original/` |
 
