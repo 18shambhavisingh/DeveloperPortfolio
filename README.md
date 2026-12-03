@@ -6,6 +6,8 @@
 [![Repo size](https://img.shields.io/github/repo-size/18shambhavisingh/DeveloperPortfolio)](https://github.com/18shambhavisingh/DeveloperPortfolio)
 [![Made with](https://img.shields.io/badge/made%20with-Bash%20%7C%20Python%20%7C%20Markdown-881337)](https://github.com/18shambhavisingh/DeveloperPortfolio)
 
+📄 **[Download the full capstone report (PDF)](docs/DeveloperPortfolio_Capstone_Report.pdf)** — 15 pages covering all four sections with the real evidence and screenshots.
+
 **Student:** Shambhavi Singh · **Roll No:** 2601060033
 **Course:** BCA (Artificial Intelligence & Data Science), Section C
 **University:** K.R. Mangalam University, Gurugram
@@ -60,6 +62,14 @@ DeveloperPortfolio/
     ├── linux_commands_*.png
     ├── github_profile.png
     └── linkedin_profile.png      ← added before submission
+```
+
+The `docs/` folder holds the generated capstone report and its build script:
+
+```text
+docs/
+├── generate_report.py
+└── DeveloperPortfolio_Capstone_Report.pdf
 ```
 
 ## Course outcome coverage
@@ -156,6 +166,9 @@ cd ../API && python fetch_github.py
 
 # Q4 — rebuild the resume PDF
 cd ../Portfolio && python generate_resume.py
+
+# Full capstone report — rebuild the PDF
+cd ../docs && python generate_report.py
 ```
 
 **Requirements:** Bash 4+, Python 3.8+, and `reportlab` only if you want to regenerate the
@@ -173,6 +186,7 @@ resume PDF. The API script uses the Python standard library, so it needs no pack
 | Raw API JSON | [`API/github_response.json`](API/github_response.json), [`API/repos_response.json`](API/repos_response.json) |
 | Resume PDF | [`Portfolio/Shambhavi_Singh_Resume.pdf`](Portfolio/Shambhavi_Singh_Resume.pdf) |
 | Learning roadmap | [`Portfolio/learning_roadmap.md`](Portfolio/learning_roadmap.md) |
+| Full capstone report | [`docs/DeveloperPortfolio_Capstone_Report.pdf`](docs/DeveloperPortfolio_Capstone_Report.pdf) |
 | Screenshots | [`Screenshots/`](Screenshots/) |
 
 ## Skills demonstrated
